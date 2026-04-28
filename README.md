@@ -1,4 +1,4 @@
-# Life HQ Tracker
+# WellBeing-Tracker
 
 A beginner-friendly React project for tracking:
 
